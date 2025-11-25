@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+setup.cfg
+speedtester.egg-info/PKG-INFO
+speedtester.egg-info/SOURCES.txt
+speedtester.egg-info/dependency_links.txt
+speedtester.egg-info/entry_points.txt
+speedtester.egg-info/requires.txt
+speedtester.egg-info/top_level.txt
