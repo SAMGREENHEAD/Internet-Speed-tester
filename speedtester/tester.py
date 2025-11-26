@@ -3,7 +3,7 @@ Automatically selects the best server and runs reliable speed tests.
 """
 import speedtest
 from datetime import datetime
-from utils import bits_to_mbps
+from .utils import bits_to_mbps
 
 THREADS = 4  # Number of threads for download/upload
 
@@ -16,7 +16,7 @@ def run_speed_test(runs: int = 1) -> dict:
     Returns:
         Dictionary of results
     """
-    st = speedtest.Speedtest()
+    st = speedtest.Speedtest(secure=True)
 
     # Automatically pick the best server
     best = st.get_best_server()

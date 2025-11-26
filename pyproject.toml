@@ -7,7 +7,7 @@ name = "speedtester"
 version = "1.0.0"
 description = "Reliable CLI internet speed tester"
 authors = [
-    { name="SAMKELO" }
+    { name="SAMKELO",email="sammsibigreenhead@gmail.com }
 ]
 readme = "README.md"
 requires-python = ">=3.8"

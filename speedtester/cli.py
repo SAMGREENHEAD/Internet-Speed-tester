@@ -3,8 +3,8 @@
 
 import argparse
 import time
-from tester import run_speed_test
-from storage import save_to_csv, save_to_json
+from .tester import run_speed_test
+from .storage import save_to_csv, save_to_json
 
 
 def human_print(result: dict):

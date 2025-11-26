@@ -1,6 +1,11 @@
 README.md
 pyproject.toml
 setup.cfg
+speedtester/__init__.py
+speedtester/cli.py
+speedtester/storage.py
+speedtester/tester.py
+speedtester/utils.py
 speedtester.egg-info/PKG-INFO
 speedtester.egg-info/SOURCES.txt
 speedtester.egg-info/dependency_links.txt

@@ -4,7 +4,6 @@ A reliable and modular **command-line internet speed tester** built with Python.
 It measures **ping, download, and upload speeds**, logs results to **CSV or JSON**, and supports **multiple runs** for averaging to improve reliability.
 
 ---
-
 ## Features
 
 - Automatically selects the **best nearby server** for accurate testing.
@@ -23,6 +22,7 @@ Requires Python 3.8+.
 Clone the repository and install locally:
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/SAMGREENHEAD/Internet-Speed-tester.git
 cd speedtester
 pip install --editable .
+python -m speedtester.cli
